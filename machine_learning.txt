@@ -1,0 +1,30 @@
+1.model training
+2.model evaluation
+3.model testing
+4.model pakaging
+5.model serving
+6.model performance monitoring
+7.model performance logging
+
+Data Engineering Pipeline
+=============================
+
+1.data ingestion
+2.exploration and validation
+3.data wrangling
+4.data labeling
+5.data splitting
+
+
+data preparation
+feature Engineering
+model training
+model evaluation
+model deployment
+
+sklearn
+pytorch
+tensorflow
+numpy
+panda
+matplotlib
